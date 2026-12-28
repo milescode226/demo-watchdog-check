@@ -1,0 +1,23 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "demo-watchdog-check",
+  "description": "Fast, lightweight github repo watchdog monitor client & toolkit, built in Python. Clean native experience with active releases.",
+  "version": "1.0.1",
+  "dateModified": "2026-12-28",
+  "codeRepository": "https://github.com/milescode226/demo-watchdog-check",
+  "issueTracker": "https://github.com/milescode226/demo-watchdog-check/issues",
+  "programmingLanguage": "Python",
+  "keywords": [
+    "cli",
+    "compliance-automation",
+    "dependency-management",
+    "github",
+    "github-repo",
+    "monitor",
+    "repo",
+    "watchdog"
+  ],
+  "license": "https://spdx.org/licenses/MIT",
+  "downloadUrl": "https://github.com/milescode226/demo-watchdog-check/releases/download/v1.0.0/demo-watchdog-check.zip"
+}
