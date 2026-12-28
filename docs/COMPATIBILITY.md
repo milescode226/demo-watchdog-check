@@ -1,6 +1,6 @@
 # Compatibility & Verification — demo-watchdog-check
 
-- **Verified Version:** `v1.0.1`
+- **Verified Version:** `v1.0.2`
 - **Last Verification Date:** `2026-12-28`
 - **Repository:** https://github.com/milescode226/demo-watchdog-check
 

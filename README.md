@@ -1,9 +1,9 @@
 # demo watchdog check
 
 <!-- keeper:status:start -->
-[![Version](https://img.shields.io/badge/version-v1.0.1-blue?style=flat-square)](https://github.com/milescode226/demo-watchdog-check/releases) ![Build](https://img.shields.io/badge/build-verified-brightgreen?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--28-lightgrey?style=flat-square) ![Language](https://img.shields.io/badge/lang-Python-informational?style=flat-square)
+[![Version](https://img.shields.io/badge/version-v1.0.2-blue?style=flat-square)](https://github.com/milescode226/demo-watchdog-check/releases) ![Build](https://img.shields.io/badge/build-verified-brightgreen?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--28-lightgrey?style=flat-square) ![Language](https://img.shields.io/badge/lang-Python-informational?style=flat-square)
 
-> **Latest Verified Build:** `v1.0.1` (2026-12-28) · **Channel:** Stable · **Integrity:** SHA-256 Verified
+> **Latest Verified Build:** `v1.0.2` (2026-12-28) · **Channel:** Stable · **Integrity:** SHA-256 Verified
 <!-- keeper:status:end -->
 
 Automated mirror backup test

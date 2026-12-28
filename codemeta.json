@@ -3,7 +3,7 @@
   "@type": "SoftwareSourceCode",
   "name": "demo-watchdog-check",
   "description": "Fast, lightweight github repo watchdog monitor client & toolkit, built in Python. Clean native experience with active releases.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "dateModified": "2026-12-28",
   "codeRepository": "https://github.com/milescode226/demo-watchdog-check",
   "issueTracker": "https://github.com/milescode226/demo-watchdog-check/issues",
